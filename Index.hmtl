@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+    <title>YAHIA | Digital Identity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="profile">
+
+        <div class="brand">YAHIA <span>NFC</span></div>
+
+        <div class="avatar">
+            <div class="avatar-inner">Y</div>
+        </div>
+
+        <h1>YAHIA</h1>
+        <p class="subtitle">DIGITAL IDENTITY</p>
+
+        <div class="separator"></div>
+
+        <p class="welcome">
+            Welcome to my digital world.
+            Connect with me everywhere.
+        </p>
+
+        <section class="social-links">
+            <a href="#" class="social">Instagram <span>↗</span></a>
+            <a href="#" class="social">Facebook <span>↗</span></a>
+            <a href="#" class="social">TikTok <span>↗</span></a>
+            <a href="#" class="social">WhatsApp <span>↗</span></a>
+            <a href="#" class="social">Telegram <span>↗</span></a>
+        </section>
+
+        <footer>
+            <p>SCAN • CONNECT • EXPLORE</p>
+            <small>© 2026 YAHIA NFC</small>
+        </footer>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
